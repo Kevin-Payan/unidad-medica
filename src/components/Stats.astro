@@ -1,0 +1,17 @@
+---
+---
+<div class="bg-navy-950 border-t border-white/8">
+  <div class="max-w-7xl mx-auto px-6 py-8 grid grid-cols-2 md:grid-cols-4 gap-6">
+    {[
+      { value: '20+',    label: 'Años al Servicio de la Comunidad' },
+      { value: '4',      label: 'Médicos Certificados'             },
+      { value: '5,000+', label: 'Pacientes Atendidos'              },
+      { value: '4.9★',   label: 'Calificación Promedio'            },
+    ].map(stat => (
+      <div class="text-center md:text-left">
+        <div class="font-playfair text-3xl font-bold text-white">{stat.value}</div>
+        <div class="text-slate-500 text-xs mt-1 leading-snug">{stat.label}</div>
+      </div>
+    ))}
+  </div>
+</div>

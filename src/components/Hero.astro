@@ -1,0 +1,83 @@
+---
+---
+<section class="relative min-h-screen flex flex-col justify-center bg-navy-950 overflow-hidden">
+  <!-- Background gradient layers -->
+  <div class="absolute inset-0 bg-gradient-to-br from-navy-950 via-navy-900 to-[#0a1f38]"></div>
+
+  <!-- Decorative blurred orbs -->
+  <div class="absolute top-1/4 right-0 w-[600px] h-[600px] bg-sky-600/10 rounded-full blur-[120px] pointer-events-none"></div>
+  <div class="absolute bottom-0 left-1/4 w-[400px] h-[400px] bg-blue-800/15 rounded-full blur-[100px] pointer-events-none"></div>
+
+  <!-- Subtle dot grid pattern -->
+  <div
+    class="absolute inset-0 opacity-[0.04] pointer-events-none"
+    style="background-image: radial-gradient(circle, #94a3b8 1px, transparent 1px); background-size: 32px 32px;"
+  ></div>
+
+  <!-- Decorative vertical line accent -->
+  <div class="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-transparent via-sky-500/50 to-transparent"></div>
+
+  <!-- Main content -->
+  <div class="relative z-10 max-w-7xl mx-auto px-6 w-full pt-32 pb-48">
+    <div class="max-w-2xl">
+      <!-- Eyebrow -->
+      <div class="flex items-center gap-3 mb-7">
+        <div class="w-10 h-px bg-sky-400"></div>
+        <span class="text-sky-400 text-xs font-semibold tracking-[0.2em] uppercase">
+          Unidad Médica María del Ángel — Mexicali, B.C.
+        </span>
+      </div>
+
+      <!-- Heading -->
+      <h1 class="font-playfair text-5xl md:text-6xl lg:text-7xl text-white font-bold leading-[1.08] mb-7">
+        Atención Médica<br/>
+        <span class="italic text-sky-300">en la que Puedes Confiar.</span>
+      </h1>
+
+      <!-- Subtext -->
+      <p class="text-slate-400 text-lg md:text-xl leading-relaxed mb-10 max-w-lg">
+        Nuestros médicos certificados aportan décadas de experiencia combinada en cada consulta — escuchando con atención, tratando con minuciosidad y cuidando con genuino compromiso.
+      </p>
+
+      <!-- CTAs -->
+      <div class="flex flex-wrap gap-4">
+        <a
+          href="#doctors"
+          class="inline-flex items-center gap-2 bg-sky-500 hover:bg-sky-400 active:bg-sky-600 text-white font-semibold px-8 py-4 rounded-xl transition-all duration-200 shadow-xl shadow-sky-600/20 hover:shadow-sky-400/30 hover:-translate-y-0.5"
+        >
+          Conoce a Nuestros Médicos
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/>
+          </svg>
+        </a>
+        <a
+          href="#contact"
+          class="inline-flex items-center gap-2 text-white border border-white/20 hover:border-white/50 hover:bg-white/5 font-semibold px-8 py-4 rounded-xl transition-all duration-200"
+        >
+          Encuéntranos
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats bar pinned to bottom of section -->
+  <div class="absolute bottom-0 left-0 right-0 border-t border-white/8 bg-white/[0.03] backdrop-blur-sm">
+    <div class="max-w-7xl mx-auto px-6 py-6 grid grid-cols-2 md:grid-cols-4 gap-6">
+      {[
+        { value: '20+',    label: 'Años al Servicio de la Comunidad' },
+        { value: '4',      label: 'Médicos Certificados'             },
+        { value: '5,000+', label: 'Pacientes Atendidos'              },
+        { value: '4.9★',   label: 'Calificación Promedio'            },
+      ].map(stat => (
+        <div class="text-center md:text-left">
+          <div class="font-playfair text-3xl font-bold text-white">{stat.value}</div>
+          <div class="text-slate-500 text-xs mt-1 leading-snug">{stat.label}</div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

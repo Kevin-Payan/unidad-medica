@@ -1,0 +1,94 @@
+---
+const values = [
+  {
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 4.875 4.7 8.818 7.603 11.082.38.293.841.44 1.397.44s1.017-.147 1.397-.44C16.3 17.068 21 13.125 21 8.25z"/>`,
+    title: 'Filosofía Centrada en el Paciente',
+    body:  'Cada decisión que tomamos comienza y termina con lo que es mejor para ti. Nos tomamos el tiempo de escucharte y comprender tus necesidades únicas.',
+  },
+  {
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/>`,
+    title: 'Medicina Basada en Evidencia',
+    body:  'Nos mantenemos al día con las últimas investigaciones clínicas, garantizando que recibas atención fundamentada en la mejor evidencia médica disponible.',
+  },
+  {
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"/>`,
+    title: 'Atención para Toda la Familia',
+    body:  'Desde recién nacidos hasta abuelos, nuestro equipo de especialistas está preparado para atender a cada miembro de tu familia.',
+  },
+];
+---
+
+<section id="about" class="py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Section label -->
+    <div class="flex items-center gap-3 mb-4">
+      <div class="w-8 h-px bg-sky-500"></div>
+      <span class="text-sky-600 text-xs font-semibold tracking-[0.2em] uppercase">Acerca de Nuestra Clínica</span>
+    </div>
+
+    <!-- Two-column layout -->
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+      <!-- Left: text -->
+      <div>
+        <h2 class="font-playfair text-4xl md:text-5xl text-navy-900 font-bold leading-tight mb-6">
+          Unidad Médica<br/><span class="text-sky-600">María del Ángel</span>
+        </h2>
+        <p class="text-slate-500 text-lg leading-relaxed mb-5">
+          La Unidad Médica María del Ángel ha sido un pilar de esta comunidad por más de dos décadas. Lo que comenzó como una práctica de un solo médico se ha convertido en un equipo de cuatro especialistas dedicados, unidos por un compromiso compartido con una atención excepcional y personalizada.
+        </p>
+        <p class="text-slate-500 text-lg leading-relaxed mb-10">
+          Creemos que la atención médica es más efectiva cuando se construye sobre la confianza. Por eso nos tomamos el tiempo de construir relaciones duraderas con nuestros pacientes, conociendo no solo su historial médico, sino su vida, sus metas y lo que más les importa.
+        </p>
+
+        <!-- Values -->
+        <div class="space-y-6">
+          {values.map(v => (
+            <div class="flex gap-4">
+              <div class="flex-shrink-0 w-11 h-11 rounded-xl bg-sky-50 flex items-center justify-center">
+                <svg class="w-5 h-5 text-sky-600" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" set:html={v.icon} />
+              </div>
+              <div>
+                <div class="font-semibold text-navy-800 mb-0.5">{v.title}</div>
+                <div class="text-slate-500 text-sm leading-relaxed">{v.body}</div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <!-- Right: image placeholder -->
+      <div class="relative">
+        <div class="relative rounded-2xl overflow-hidden aspect-[4/5] bg-gradient-to-br from-navy-100 to-sky-100 shadow-2xl shadow-navy-200/50">
+          <!-- Replace with <img src="..." alt="Consultorio"> when you have a photo -->
+          <div class="absolute inset-0 flex flex-col items-center justify-center text-navy-300 gap-3">
+            <svg class="w-20 h-20 opacity-40" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3.75h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z"/>
+            </svg>
+            <span class="text-sm font-medium opacity-50">Foto del Consultorio</span>
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-navy-900/20 to-transparent"></div>
+        </div>
+
+        <!-- Floating accent card -->
+        <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl p-5 shadow-xl shadow-navy-100/60 border border-slate-100">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-full bg-emerald-50 flex items-center justify-center">
+              <svg class="w-6 h-6 text-emerald-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="font-semibold text-navy-900 text-sm">Aceptando Nuevos Pacientes</div>
+              <div class="text-slate-400 text-xs mt-0.5">Se aceptan los principales seguros médicos</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Decorative block behind the image -->
+        <div class="absolute -z-10 -top-4 -right-4 w-full h-full rounded-2xl bg-sky-100/60 border border-sky-200/50"></div>
+      </div>
+    </div>
+  </div>
+</section>
